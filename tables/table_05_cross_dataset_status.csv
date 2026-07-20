@@ -1,0 +1,6 @@
+train,test,status,minADE_m
+nuScenes mini,nuScenes mini,evaluated locally,0.3609911799430847
+nuScenes mini,nuScenes trainval,not evaluated,
+nuScenes mini,Waymo,not evaluated,
+nuScenes mini,Argoverse 2,not evaluated,
+nuScenes mini,CODA,not evaluated,

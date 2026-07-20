@@ -1,0 +1,2 @@
+comparison,paired_samples,wilcoxon_statistic,p_value,paired_effect_size_dz
+PMT minADE < constant velocity minADE,1676,564431.0,1.520697104833986e-12,-0.24778899550437927

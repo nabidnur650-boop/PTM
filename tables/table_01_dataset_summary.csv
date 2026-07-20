@@ -1,0 +1,4 @@
+split,scenes,windows,shards
+train,6,3057,6
+val,2,648,2
+test,2,1676,4

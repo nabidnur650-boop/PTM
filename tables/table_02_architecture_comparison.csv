@@ -1,0 +1,4 @@
+model,parameters,memory_slots,modes
+Constant velocity,0,0,1
+Transformer (no memory),2052200,0,6
+Full PMT,2052200,12,6
